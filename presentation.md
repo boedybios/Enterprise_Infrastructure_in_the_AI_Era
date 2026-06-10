@@ -131,10 +131,10 @@ Each box sits **inside** the one before it. **Agentic AI** is the newest layer: 
 
 ## AI has moved from the lab into the boardroom
 
-- Roughly **3 in 4 large enterprises** now run AI in production — up from about 4 in 10 two years ago.
+- Roughly **3 in 4 large enterprises** now run AI in production.
 - Enterprise AI spending is estimated in the **hundreds of billions of dollars** in 2026.
 - The time to move an AI idea into production has fallen from about **a year to a matter of months**.
-- In Indonesia, a large majority of enterprises already use AI, and worker adoption of generative AI is **among the highest in the world** (second only to India in Asia-Pacific).
+- In Indonesia, a large number of enterprises already use AI, and worker adoption of generative AI is **among the highest in the world** (second only to India in Asia-Pacific).
 
 ---
 
@@ -142,17 +142,14 @@ Each box sits **inside** the one before it. **Agentic AI** is the newest layer: 
 
 ---
 
-> AI today is less about "trying something new" and more about **deciding how to run the business differently**.
-
----
-
 ## Real-World: A telco that turned AI into savings
 
-**Indosat Ooredoo Hutchison (IOH)** integrated Indonesia's local AI model — Sahabat-AI — into daily operations across HR and sales.
+**Indosat Ooredoo Hutchison (IOH)** — Indonesia's second-largest operator — embedded AI into its core network, using machine learning to forecast traffic and plan capacity.
 
 The outcome:
-- **22% of capital expenditure** was reallocated after AI-driven optimization.
-- Decisions that took weeks now take days.
+- Capacity-planning accuracy rose to about **98%**.
+- **Capital expenditure was cut by ~22%** in a year — even while the network kept expanding.
+- The same group is also building Indonesia's sovereign LLM, **Sahabat-AI**.
 
 ---
 
@@ -210,12 +207,13 @@ Three layers, all working together:
 
 ---
 
-## Real-World: BDx CGK4, Jakarta
+## Real-World: BDx CGK4, near Jakarta
 
-Launched at the end of 2025, now fully operational:
+Phase 1 live since 2024 and now scaling fast (Jatiluhur, West Java):
 
 - One of the most connected AI campuses in Southeast Asia.
 - **Powered by renewable energy**, aligned with Indonesian data residency rules.
+- Built for high-density AI — **up to ~120 kW per rack** with liquid cooling.
 - Designed to support **local AI businesses**, not just to host foreign workloads.
 
 **Insight:**
@@ -334,7 +332,6 @@ Four phases that work in practice:
 - A **3-million digital talent gap**.
 - Early-stage data and governance maturity.
 - Power supply and where to site new data centers.
-- A widening gap between large enterprises and SMEs.
 
 ---
 
@@ -351,7 +348,7 @@ Four phases that work in practice:
 <div class="note">Figures in this deck are drawn from a mix of <strong>primary reporting</strong> and <strong>industry commentary</strong>. Headline percentages from analyst blogs and vendor "research" pages should be read as <strong>directional</strong>, not precise. The strongest, independently verifiable anchors are: the <strong>Business Times / Kantar</strong> ASEAN survey, <strong>ANTARA</strong> reporting on Indonesian investment and policy, and <strong>Data Center Knowledge</strong> on infrastructure.</div>
 
 The two telco / Indonesia data points worth trusting most:
-- **IOH reallocated up to 22% of capital expenditure** using AI (on-record, BT/Kantar).
+- **IOH cut capital expenditure by ~22%** using AI for network capacity planning (on record, IOH CEO).
 - **Indonesia faces a ~3 million digital-talent gap** (Deputy Minister, via ANTARA).
 
 ---
@@ -359,6 +356,8 @@ The two telco / Indonesia data points worth trusting most:
 ## References — primary / verified
 
 - Business Times — [*Indonesia Leads ASEAN in AI Adoption (BT/Kantar Survey)*](https://www.businesstimes.com.sg/singapore/indonesia-leads-asean-ai-adoption-demand-sovereign-models-rises-bt-survey)
+- Fierce Network — [*Indosat Cut Capex 22% Using AI for Network Planning*](https://www.fierce-network.com/wireless/indosat-using-ai-overhaul-its-operations-heres-how)
+- BDx Data Centers — [*CGK4: Indonesia's First Renewable-Powered AI Campus (up to 120 kW/rack)*](https://www.bdxworld.com/press-release/bdx-data-centers-launches-first-phase-of-500mw-renewable-powered-ai-campus-in-indonesia/)
 - ANTARA News — [*BP Batam Oversees US$5 Billion AI Data Center Investment*](https://en.antaranews.com/news/416917/bp-batam-oversees-us5-billion-investment-in-ai-data-center)
 - Let's Data Science / ANTARA — [*Three Pillars of Indonesia AI Policy*](https://letsdatascience.com/news/indonesia-outlines-three-pillars-for-national-ai-policy-2985ba19)
 - Data Center Knowledge — [*Data Center World 2026: AI Pushes Infrastructure to New Limits*](https://www.datacenterknowledge.com/build-design/data-center-world-2026-ai-pushes-infrastructure-to-new-limits)
